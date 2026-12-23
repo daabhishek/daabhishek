@@ -16,4 +16,4 @@ Open to **Data Analyst internship and entry-level roles** · Immediate joining �
 | [Haldiram Restaurant Sales Dashboard](https://github.com/daabhishek/Haldiram-Restaurant-Dashboard) | Top items, channels and order fulfillment (sample data, 31,000+ records) | Power BI, Power Query, DAX, Excel |
 
 ## 📫 Connect
-[LinkedIn](https://linkedin.com/in/daabhishek) · [Portfolio](https://graphicsyard.com) · abhidwwork@gmail.com
+[LinkedIn](https://linkedin.com/in/daabhishek) · abhidwwork@gmail.com
