@@ -1,3 +1,5 @@
+<img src="Github_banner.png" alt="Abhishek Dwivedi - Data Analyst & Graphic Designer" width="100%">
+
 # Hi, I'm Abhishek Dwivedi 👋
 
 **Data Analyst** with a graphic design background. I turn raw data into clear dashboards and insights.
