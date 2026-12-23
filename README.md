@@ -1,4 +1,4 @@
-<img src="Github_banner.png" alt="Abhishek Dwivedi - Data Analyst & Graphic Designer" width="100%">
+<img src="Github_banner_C.png" alt="Abhishek Dwivedi - Data Analyst & Graphic Designer" width="100%">
 
 # Hi, I'm Abhishek Dwivedi 👋
 
